@@ -36,7 +36,7 @@ Combine supply-side and demand-side estimates using their arithmetic average.
 - Business Analysis
 
 ## Project Structure
-- `data/` – Original Excel market sizing model.
+- vietnam_ev_market_model.xlsx – Original Excel market sizing model.
 - methodology.md – Methodology and model documentation.
 
 ## Disclaimer
