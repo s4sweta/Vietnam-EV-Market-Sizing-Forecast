@@ -37,7 +37,7 @@ Combine supply-side and demand-side estimates using their arithmetic average.
 
 ## Project Structure
 - `data/` – Original Excel market sizing model.
-- `docs/` – Methodology and model documentation.
+- methodology.md – Methodology and model documentation.
 
 ## Disclaimer
 This is an assumption-driven market sizing and forecasting model. Estimates depend on the assumptions used in the workbook and should not be interpreted as official market projections.
